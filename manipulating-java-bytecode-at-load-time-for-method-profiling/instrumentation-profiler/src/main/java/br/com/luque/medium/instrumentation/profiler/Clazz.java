@@ -7,6 +7,7 @@ public class Clazz {
     private final Set<Method> methods = new HashSet<>();
 
     public Clazz(String name) {
+        System.out.println("Entering Clazz");
         setName(name);
     }
 

@@ -8,7 +8,7 @@ import br.com.leandroluque.virtualdrive.domain.Test1;
 public class Main {
 	public static void main(String[] args) {
 		System.out.println("Entering main class");
-		//Test1.testmethod1();
+		Test1.testmethod1();
 		Folder root = new Folder("root");
 		Folder opt = root.newFolder("opt");
 		Folder homebrew = opt.newFolder("homebrew");

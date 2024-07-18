@@ -10,6 +10,7 @@ public class Method {
     private final Collection<MethodCall> methodCalls = new ArrayList<>();
 
     public Method(boolean constructor, String name, String returnType, String... parameterTypes) {
+        System.out.println("Entering Method class");
         setConstructor(constructor);
         setName(name);
         setReturnType(returnType);
