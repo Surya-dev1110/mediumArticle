@@ -24,8 +24,8 @@ public enum CallLog {
     public Method getMethod(String className, boolean constructor, String methodName, String methodReturnType, String... methodParameterTypes) {
         Clazz clazz = getClazz(className);
         Method method = clazz.getMethods().stream().filter(m -> m.getName().equals(methodName)
-            && m.getReturnType().equals(methodReturnType)
-            && Arrays.equals(m.getParameterTypes(), methodParameterTypes))
+                && m.getReturnType().equals(methodReturnType)
+                && Arrays.equals(m.getParameterTypes(), methodParameterTypes))
             .findFirst()
             .orElse(null);
         if(null == method) {
