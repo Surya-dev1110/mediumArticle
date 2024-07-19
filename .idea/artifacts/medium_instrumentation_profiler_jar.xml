@@ -4,6 +4,7 @@
     <root id="archive" name="medium-instrumentation-profiler.jar">
       <element id="module-output" name="medium-instrumentation-profiler" />
       <element id="extracted-dir" path="$MAVEN_REPOSITORY$/org/javassist/javassist/3.29.2-GA/javassist-3.29.2-GA.jar" path-in-jar="/" />
+      <element id="library" level="project" name="Maven: org.javassist:javassist:3.29.2-GA" />
     </root>
   </artifact>
 </component>

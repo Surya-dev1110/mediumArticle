@@ -10,7 +10,7 @@ public class MethodCall {
     private long endTimeNano;
 
     public MethodCall(long threadId) {
-        System.out.println("Entering method call");
+
         setThreadId(threadId);
     }
 

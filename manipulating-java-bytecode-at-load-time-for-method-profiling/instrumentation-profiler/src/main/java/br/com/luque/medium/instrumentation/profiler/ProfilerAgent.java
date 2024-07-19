@@ -17,7 +17,7 @@ public class ProfilerAgent {
     public static boolean shutdownAdded = false;
 
     public static void premain(String agentArgs, Instrumentation inst) {
-        System.out.println("Entering pre main class");
+
         assert(CallLog.INSTANCE != null);
         inst.addTransformer(new ClassFileTransformer() {
             @Override
@@ -68,7 +68,7 @@ public class ProfilerAgent {
             }
         });
         if (!shutdownAdded) {
-            System.out.println("Entering pre main class shut");
+
             Runtime.getRuntime().addShutdownHook(new Thread(ProfilerAgent::runCleanupMethod));
             shutdownAdded = true;
         }
@@ -81,7 +81,7 @@ public class ProfilerAgent {
     }
 
     private static String getMethodArguments(CtBehavior method) throws NotFoundException {
-        System.out.println("Entering getmethod arg");
+
         UUID executionId = UUID.randomUUID();
         String arguments = "Thread.currentThread().getId(),"; // Thread ID.
         arguments += "\"%s\",".formatted(method.getDeclaringClass().getName()); // Class name.
